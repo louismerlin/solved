@@ -39,7 +39,7 @@ Here are links to other people who are doing the same thing:
 
 <br>
 
-[01](#issue-01) | [02](#issue-02) | [03](#issue-03) | [04](#issue-04) | [05](#issue-05) | [06](#issue-06) | [07](#issue-07) | [08](#issue-08) | [09](#issue-09) | [10](#issue-10) | [11](#issue-11) | [12](#issue-12) | [13](#issue-13) | [14](#issue-14) | [15](#issue-15) | [16](#issue-16) | [17](#issue-17) | [18](#issue-18) | [19](#issue-19) | [20](#issue-20) | [Other](#other-99)
+[01](#issue-01) | [02](#issue-02) | [03](#issue-03) | [04](#issue-04) | [05](#issue-05) | [06](#issue-06) | [07](#issue-07) | [08](#issue-08) | [09](#issue-09) | [10](#issue-10) | [11](#issue-11) | [12](#issue-12) | [13](#issue-13) | [14](#issue-14) | [15](#issue-15) | [16](#issue-16) | [17](#issue-17) | [18](#issue-18) | [19](#issue-19) | [20](#issue-20) | [21](#issue-21) | [22](#issue-22) | [Other](#other-99)
 
 <br>
 
@@ -457,6 +457,7 @@ Waiting on the 3-month solution embargo, look back here soon.
 <div class="column img-column">
 <img alt="18 (TBD) Cover" src="./images/18.jpg">
 <img alt="18 (TBD) Alternative Cover" src="./images/18b.jpg">
+<img alt="18 (TBD) Second Alternative Cover" src="./images/18c.jpg">
 </div>
 </div>
 
@@ -473,6 +474,7 @@ The 19th issue will come out in November 2026.
 <div class="column img-column">
 <img alt="19 (TBD) Cover" src="./images/19.jpg">
 <img alt="19 (TBD) Alternative Cover" src="./images/19b.jpg">
+<img alt="19 (TBD) Second Alternative Cover" src="./images/19c.jpg">
 </div>
 </div>
 
@@ -489,6 +491,39 @@ The 20th issue will come out in December 2026.
 <div class="column img-column">
 <img alt="20 (TBD) Cover" src="./images/20.jpg">
 <img alt="20 (TBD) Alternative Cover" src="./images/20b.jpg">
+<img alt="20 (TBD) Second Alternative Cover" src="./images/20c.jpg">
+</div>
+</div>
+
+<br>
+
+## <a id="issue-21"></a> 21 - TBD
+
+<div class="row">
+<div class="column">
+
+The 21st issue will come out in January 2027.
+
+</div>
+<div class="column img-column">
+<img alt="21 (TBD) Cover" src="./images/21.jpg">
+<img alt="21 (TBD) Alternative Cover" src="./images/21b.jpg">
+</div>
+</div>
+
+<br>
+
+## <a id="issue-22"></a> 22 - TBD
+
+<div class="row">
+<div class="column">
+
+The 22nd issue will come out in February 2027.
+
+</div>
+<div class="column img-column">
+<img alt="22 (TBD) Alternative Cover" src="./images/22b.jpg">
+<img alt="22 (TBD) Second Alternative Cover" src="./images/22c.jpg">
 </div>
 </div>
 
