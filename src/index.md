@@ -417,7 +417,7 @@ Writing in progress, please check back soon!
 
 The 16th issue came out in August 2026.
 
-Waiting on the 3-month solution embargo, look back here soon.
+Writing in progress, please check back soon!
 
 </div>
 <div class="column img-column">
@@ -444,7 +444,7 @@ Waiting on the 3-month solution embargo, look back here soon.
 
 <br>
 
-## <a id="issue-18"></a> 18 - TBD
+## <a id="issue-18"></a> 18 - ALPHA
 
 <div class="row">
 <div class="column">
@@ -463,12 +463,12 @@ Waiting on the 3-month solution embargo, look back here soon.
 
 <br>
 
-## <a id="issue-19"></a> 19 - TBD
+## <a id="issue-19"></a> 19 - THE STRAY
 
 <div class="row">
 <div class="column">
 
-The 19th issue will come out in November 2026.
+The 19th issue came out in November 2026.
 
 </div>
 <div class="column img-column">
