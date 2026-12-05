@@ -400,7 +400,10 @@ The 14th issue came out in June 2026.
 
 The 15th issue came out in July 2026.
 
-Writing in progress, please check back soon!
+### [Cover Challenge](./15/cover.html)
+### [Crack the \*\*\*\*\*\*](./15/crack.html)
+### [Challenge #1 - Imperfects](./15/1.html)
+### [Challenge #2 - Get More](./15/2.html)
 
 </div>
 <div class="column img-column">
